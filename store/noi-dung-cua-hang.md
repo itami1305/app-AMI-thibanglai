@@ -6,7 +6,7 @@ Chép nguyên văn từng khối. `<TÊN-MIỀN>` là địa chỉ HTTPS thật 
 
 | Mục | Giá trị |
 | --- | --- |
-| Mã ứng dụng (cả hai bên) | `vn.ami.drivemaster` |
+| Mã ứng dụng (cả hai bên) | `vn.com.thibanglai.ami` |
 | Ngôn ngữ chính | Tiếng Việt |
 | Danh mục | Giáo dục (Education) |
 | Giá | Miễn phí, không có mua trong ứng dụng, không quảng cáo |
@@ -94,7 +94,17 @@ gplx,600 câu,thi thử,lý thuyết lái xe,điểm liệt,sa hình,ô tô,xe m
 2026 Công ty TNHH MTV ĐẠI LONG - AMI
 ```
 
-Hình: `anh/app-store/`, 6 ảnh 1320 × 2868 cho nhóm iPhone màn hình lớn 6.9 inch. Icon đã nằm trong bản build, không phải tải riêng.
+Hình trong `anh/app-store/` (icon đã nằm trong bản build, không phải tải riêng):
+
+| Chỗ tải trong App Store Connect | File | Bắt buộc |
+| --- | --- | --- |
+| iPhone with Dynamic Island (medium display) | 6 ảnh 1206 × 2622 trong `iphone-1206x2622/` | Có, ít nhất 1 ảnh |
+| iPhone with Dynamic Island (large display) | 6 ảnh 1320 × 2868 | Nên có |
+| iPad 13-inch display | 5 ảnh 2064 × 2752 trong `ipad-2064x2752/` | Không, vì app chỉ khai chạy trên iPhone |
+| Header and Search Results → Product page header | `header-3840x1646.png` | Không |
+| Header and Search Results → Search results | `search-results-3840x2560.png` | Không |
+
+Ảnh iPad chỉ bắt buộc khi đổi `ios.supportsTablet` trong `app.json` thành `true`. Từ tháng 4/2027, app build bằng SDK iOS 27.1 trở lên phải có thêm ảnh iPhone Duo.
 
 **App Review Information → Notes** (điền tài khoản thử vào ô Sign-in; không ghi mật khẩu trong file này)
 

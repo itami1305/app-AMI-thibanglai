@@ -8,7 +8,7 @@ Làm từ trên xuống. Phần A chặn mọi bước sau.
 - [ ] **Google Play Console** (25 USD, một lần). Nên đăng ký loại *Tổ chức*, cần mã D-U-N-S. Tài khoản cá nhân tạo sau 13/11/2023 phải thử nghiệm kín với ít nhất 12 người trong 14 ngày liên tục rồi mới được phát hành.
 - [ ] **Apple Developer Program** (99 USD mỗi năm), loại *Organization*, cũng cần D-U-N-S.
 - [ ] **Tài khoản Expo** (expo.dev) để build trên máy chủ của Expo. Không cần máy Mac.
-- [ ] **Chốt mã ứng dụng `vn.ami.drivemaster`.** Đã tải bản đầu tiên lên thì không đổi được nữa.
+- [ ] **Chốt mã ứng dụng `vn.com.thibanglai.ami`.** Đã tải bản đầu tiên lên thì không đổi được nữa.
 - [ ] **Duyệt nội dung pháp lý**: trang `/chinh-sach-bao-mat`, `/xoa-tai-khoan` (có cam kết xử lý trong 30 ngày) và [khai-bao-du-lieu.md](khai-bao-du-lieu.md).
 - [ ] **Tạo hai tài khoản thử trên máy chủ thật** cho người duyệt, trong trang admin: một học viên đã ghi danh, một giáo viên đã duyệt, có sẵn vài ca dạy để đặt. Không chạy `AppDemoSeeder` trên máy chủ thật.
 
@@ -74,7 +74,7 @@ npm run release:ios
 ```
 
 1. Đăng nhập Apple ID khi EAS hỏi; EAS tự tạo chứng chỉ và mã ứng dụng.
-2. App Store Connect → My Apps → New App, chọn mã `vn.ami.drivemaster`.
+2. App Store Connect → My Apps → New App, chọn mã `vn.com.thibanglai.ami`.
 3. Tải bản build lên:
 
 ```powershell
@@ -90,7 +90,7 @@ Tăng `version` trong `app.json`. Số build do EAS tự tăng. Muốn buộc ng
 
 ## Về ảnh chụp màn hình
 
-Ảnh trong `anh/` chụp từ bản web của chính app, đúng kích thước yêu cầu; bốn màn học viên dùng dữ liệu mẫu. Nên chụp lại trên máy thật nếu giao diện đổi. Ảnh "6-truong-thi" có tên trường thật: cần trường đồng ý, nếu không thì bỏ ảnh này.
+Ảnh trong `anh/` chụp từ bản web của chính app, đúng kích thước yêu cầu; bốn màn học viên dùng dữ liệu mẫu. Nên chụp lại trên máy thật nếu giao diện đổi. Ảnh "6-truong-thi" có tên trường thật: cần trường đồng ý, nếu không thì bỏ ảnh này. Ảnh 1 đến 5 chụp ngày 18/12/2026; ảnh 6 chụp ngày 16/12/2026 và không có bản iPad vì danh sách trường đang có trường thử. Khi chụp lại thì làm lại mọi khổ, ảnh header, ảnh search results và ảnh bìa Google Play.
 
 ## Nguồn quy định (đọc ngày 16/12/2026)
 
@@ -100,4 +100,4 @@ Tăng `version` trong `app.json`. Số build do EAS tự tăng. Muốn buộc ng
 - [Google Play: hình ảnh](https://support.google.com/googleplay/android-developer/answer/9866151)
 - [Apple: yêu cầu SDK iOS 26](https://developer.apple.com/news/upcoming-requirements/), ảnh build Expo 55 dùng [Xcode 26.2](https://docs.expo.dev/build-reference/infrastructure.md)
 - [Apple: quy định duyệt app](https://developer.apple.com/app-store/review/guidelines/)
-- [Apple: kích thước ảnh](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications)
+- [Apple: kích thước ảnh](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications) và [ảnh header, search results](https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications) (đọc ngày 18/12/2026)
