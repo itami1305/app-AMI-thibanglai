@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "AMI đi thi bằng lái",
+    "slug": "ami-drive-master",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "amidrive",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/images/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "vn.com.thibanglai.ami",
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "vi",
+        "CFBundleAllowMixedLocalizations": true
+      }
+    },
+    "android": {
+      "package": "vn.com.thibanglai.ami",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon-ami.png",
+        "backgroundColor": "#ffffff"  
+      },
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      "expo-secure-store",
+      "expo-document-picker",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Dùng Face ID để đăng nhập nhanh vào AMI đi thi bằng lái."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-logo.png",
+          "imageWidth": 160,
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ]
+  }
+}
